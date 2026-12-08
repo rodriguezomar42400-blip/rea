@@ -1,4 +1,4 @@
-<div align="center">
+4c3652a0430d323eb07c31da3d596fc434ba26ca<div align="center">
 
 <img src="docs/assets/rea-logo.png" alt="REA: Reverse Engineer Anything logo" width="200">
 
